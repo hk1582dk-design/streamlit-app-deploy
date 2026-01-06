@@ -1,0 +1,6 @@
+{
+  "python.defaultInterpreterPath": "/Users/hamadakenta/Downloads/streamlit-llm-app/env/bin/python",
+  "python.analysis.extraPaths": [
+    "/Users/hamadakenta/Downloads/streamlit-llm-app/env/lib/python3.14/site-packages"
+  ]
+}
